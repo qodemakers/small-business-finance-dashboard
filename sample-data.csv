@@ -1,0 +1,11 @@
+date,type,category,description,amount
+2026-01-05,income,Sales,Sample product sales,1200.00
+2026-01-12,expense,Supplies,Sample packaging supplies,180.50
+2026-01-20,expense,Software,Sample monthly software,49.99
+2026-02-03,income,Sales,Sample product sales,1450.00
+2026-02-10,expense,Shipping,Sample shipping costs,210.25
+2026-02-18,expense,Marketing,Sample advertising,120.00
+2026-03-02,income,Sales,Sample product sales,980.75
+2026-03-09,income,Services,Sample design service,600.00
+2026-03-15,expense,Supplies,Sample packaging supplies,95.40
+2026-03-22,expense,Software,Sample monthly software,49.99
